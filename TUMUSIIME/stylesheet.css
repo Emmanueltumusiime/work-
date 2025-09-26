@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  background: grey;
+  padding: 45px;
+}
+
+.POSTS {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 10px black;
+  width: 32%; 
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.cardcontent {
+  padding: 15px;
+  flex-grow: 1;
+}
+
+.date {
+  
+  display: block;
+  font-size: 14px;
+  color: blue;
+  margin-bottom: 8px;
+}
+
+.post-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.descr {
+  font-size: 15px;
+  color: black;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.card-footer.pink {
+  background: red
+}
+
+.card-footer.orange {
+  background: orange
+}
+
+.card-footer.green {
+  background: green
+}
